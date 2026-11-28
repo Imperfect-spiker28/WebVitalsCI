@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webvitalsci"
+version = "0.1.0"
+description = "Zero-dependency static bundle budget and web performance regression checker for CI/CD."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Anwin C M", email = "Anwincm8@gmail.com"}]
+dependencies = []
+
+[project.scripts]
+webvitalsci = "webvitalsci.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
