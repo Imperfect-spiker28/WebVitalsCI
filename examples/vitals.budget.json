@@ -1,0 +1,6 @@
+{
+  "max_js_kb": 100,
+  "max_css_kb": 40,
+  "max_total_kb": 500,
+  "max_asset_kb": 150
+}
